@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Test files that get transformed (generated outputs under tests/input/)
+**/tests/input/*
+
+# System files
+.DS_Store
+**/.DS_Store
